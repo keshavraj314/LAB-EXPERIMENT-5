@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Course Enrollment</title>
+</head>
+<body>
+
+  <h3>Course Enrollment System</h3>
+
+  Department:
+  <select id="deptDropdown" onchange="showDetails()">
+    <option value="CSE">CSE</option>
+    <option value="IT">IT</option>
+  </select>
+
+  Course:
+  <select id="courseDropdown" onchange="showDetails()">
+    <option value="JavaScript">JavaScript</option>
+    <option value="React JS">React JS</option>
+    <option value="Python">Python</option>
+  </select>
+
+  <div id="output"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
